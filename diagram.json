@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "author": "Godman Peter",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-breadboard-mini",
+      "id": "bb1",
+      "top": -27.9,
+      "left": 358.7,
+      "rotate": 180,
+      "attrs": {}
+    },
+    {
+      "type": "board-esp32-devkit-c-v4",
+      "id": "esp",
+      "top": 27.14,
+      "left": 195.7,
+      "rotate": 90,
+      "attrs": {}
+    },
+    { "type": "wokwi-potentiometer", "id": "pot1", "top": -78.1, "left": 182.2, "attrs": {} },
+    { "type": "wokwi-potentiometer", "id": "pot2", "top": -78.1, "left": 278.2, "attrs": {} },
+    { "type": "wokwi-dht22", "id": "dht1", "top": -124.5, "left": 42.6, "attrs": {} }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "pot1:SIG", "esp:35", "green", [ "v9.6", "h124.4" ] ],
+    [ "pot2:SIG", "esp:34", "green", [ "v9.6", "h-29.2" ] ],
+    [ "pot2:VCC", "bb1:16t.a", "red", [ "v19.2", "h-202.4", "v182.4", "h249.6" ] ],
+    [ "pot1:VCC", "bb1:15t.a", "red", [ "v28.8", "h-116", "v182.4", "h268.8", "v-9.6" ] ],
+    [ "esp:GND.1", "bb1:17b.f", "black", [ "v-57.45", "h38.4", "v-9.6" ] ],
+    [ "pot2:GND", "bb1:16b.f", "black", [ "v38.4", "h67.2" ] ],
+    [ "pot1:GND", "bb1:15b.f", "black", [ "v48", "h9.6" ] ],
+    [ "esp:3V3", "bb1:17t.a", "red", [ "v0" ] ],
+    [ "dht1:VCC", "bb1:14t.a", "red", [ "v220.8", "h336" ] ],
+    [ "dht1:SDA", "esp:4", "green", [ "v230.4", "h9.7" ] ],
+    [ "dht1:GND", "bb1:1b.f", "black", [ "v9.6", "h86.4", "v-86.4", "h374.4", "v105.6" ] ]
+  ],
+  "dependencies": {}
+}
