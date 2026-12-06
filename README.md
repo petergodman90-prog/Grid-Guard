@@ -43,6 +43,7 @@ The DHT22 provides temperature readings for environmental monitoring.
 
 ##Simulation
 
+![Grid Guard Wokwi Simulation](grid-guard-simulation.png)
 The system was developed and tested using the Wokwi online simulator.
 
 The simulation uses configurable sensor inputs to represent different electrical conditions and test the system's response.
