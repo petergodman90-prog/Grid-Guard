@@ -22,6 +22,7 @@ Developed using an ESP32 and simulated with Wokwi, the project explores how embe
 - DHT22 temperature and humidity sensor
 - Wokwi online simulator
 - Simulated analog sensor inputs
+- Three potentiometers for simulated voltage, current, and overload inputs
 
 ## System Features
 
@@ -31,6 +32,14 @@ Developed using an ESP32 and simulated with Wokwi, the project explores how embe
 - Temperature monitoring
 - Power interruption detection
 - Warning and critical threshold detection
+
+ #Simulation Approach
+
+Potentiometers are used as adjustable analog inputs to simulate changing electrical conditions.
+
+This allows the system to be tested under different operating conditions without requiring physical electrical measurement equipment.
+
+The DHT22 provides temperature readings for environmental monitoring.
 
 ##Simulation
 
